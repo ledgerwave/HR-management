@@ -1,6 +1,6 @@
 // __tests__/authenticate.test.ts
 import { login, signOut } from "@/features/auth/actions/authenticate";
-import { createClient } from "@/lib/auth";
+import { createClient } from "@/lib/auth/auth";
 
 jest.mock("@/lib/auth", () => ({
   createClient: jest.fn(),
